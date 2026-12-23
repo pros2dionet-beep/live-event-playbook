@@ -31,7 +31,7 @@
 
 PROSTUDIO.NET, студия прямых трансляций. Работаем в Москве, Санкт-Петербурге и других городах. Если остались вопросы по вашей программе, напишите нам.
 
-[Сайт](https://prostudio.net/) · [Telegram](https://t.me/prostudionet) · info@prostudio.net
+[Сайт](https://prostudio.net/) · [Telegram](https://t.me/prostudio_net) · info@prostudio.net
 
 ## Лицензия
 
