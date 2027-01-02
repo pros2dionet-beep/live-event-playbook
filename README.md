@@ -28,6 +28,7 @@
 | Написать спикеру о выступлении | [Что написать спикеру о презентации и выступлении? Готовое письмо](templates/pamyatka-spikeru.md) |
 | Собрать презентации | [Как собрать презентации и не искать файл за пять минут до выхода?](checklists/sbor-prezentaciy.md) |
 | Показать PDF с режимом докладчика | [Как показывать PDF и видеть следующий слайд?](docs/pdf-i-sleduyushchiy-slayd.md) |
+| Уложиться в программу | [Как удержать программу конференции в графике?](docs/taymer-spikera.md) |
 
 ## Новости
 
@@ -48,10 +49,10 @@
 
 PROSTUDIO.NET, студия прямых трансляций. Работаем в Москве, Санкт-Петербурге и других городах. Если остались вопросы по вашей программе, напишите нам.
 
-[Сайт](https://prostudio.net/) · [Telegram](https://t.me/prostudio_net) · info@prostudio.net
+[Сайт](https://prostudio.net/?utm_source=github_playbook&utm_medium=referral&utm_campaign=live_event_playbook&utm_content=readme) · [Telegram](https://t.me/prostudio_net?utm_source=github_playbook&utm_medium=referral&utm_campaign=live_event_playbook&utm_content=readme) · info@prostudio.net
 
 ## Лицензия
 
 Тексты опубликованы по лицензии [CC BY 4.0](LICENSE). Их можно копировать и менять, в том числе для работы, если указать автора, PROSTUDIO.NET, и дать ссылку на этот справочник.
 
-Обновлено: 1 января 2027
+Обновлено: 2 января 2027
